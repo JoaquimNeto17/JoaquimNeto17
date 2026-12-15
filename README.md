@@ -1,7 +1,5 @@
 # Joaquim Neto
 
-<img src="assets/developer-illustration.svg" alt="Ilustração de um notebook com código Python e visualização de dados" width="290" align="right" />
-
 **Desenvolvimento de Software | Análise de Dados**
 
 Sou estudante de Análise e Desenvolvimento de Sistemas no SENAI. Tenho experiência com desenvolvimento web e bancos de dados.
@@ -11,7 +9,9 @@ Meu foco de estudo atual é a análise de dados com Python, SQL e Power BI, incl
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaquimNeto17)
 [![Portfólio](https://img.shields.io/badge/Meus_projetos-1F6FEB?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaquimNeto17?tab=repositories)
 
-<br clear="both" />
+<p align="center">
+  <img src="assets/developer-illustration.svg" alt="Ilustração de um notebook com código Python e visualização de dados" width="260" />
+</p>
 
 ## Tecnologias e ferramentas
 
