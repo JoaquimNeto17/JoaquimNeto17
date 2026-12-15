@@ -1,62 +1,96 @@
-<div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Joaquim Neto. Software Development &amp; Data Analytics. Desenvolvendo soluções. Explorando dados." />
-</div>
+# Olá, eu sou Joaquim Neto!
 
-## 01 / Sobre mim
+<img src="assets/developer-illustration.svg" alt="Notebook com código Python e gráfico de dados" width="320" align="right" />
 
-Estudante de **Análise e Desenvolvimento de Sistemas no SENAI**, com foco em desenvolvimento de software, bancos de dados e análise de dados.
+**Desenvolvimento de software · Dados & Analytics**
 
-Desenvolvo soluções digitais para problemas reais e busco aprofundar meus conhecimentos em engenharia de software e inteligência analítica.
+Estudante de Análise e Desenvolvimento de Sistemas no SENAI, com interesse em software, bancos de dados e inteligência analítica.
 
-## 02 / Tech stack
+Desenvolvo aplicações web e soluções para problemas reais. Atualmente, estou direcionando meus estudos para análise de dados e inteligência esportiva.
 
-| Desenvolvimento | Dados &amp; Analytics | Ferramentas e infraestrutura |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,react&amp;theme=dark" alt="HTML, CSS, JavaScript e React" /> | <img src="https://skillicons.dev/icons?i=py,mysql,postgres&amp;theme=dark" alt="Python, MySQL e PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" alt="Git, GitHub, VS Code e Figma" /> |
-| HTML · CSS · JavaScript · React | Python · SQL | Git · GitHub · VS Code · Figma |
-| React Native · Expo · Flask · PHP | Power BI · Excel | Supabase · Firebase · Vercel |
+[![GitHub](https://img.shields.io/badge/GitHub-JoaquimNeto17-1F6FEB?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaquimNeto17)
+[![Projetos](https://img.shields.io/badge/Conheça_meus_projetos-1F6FEB?style=flat-square)](https://github.com/JoaquimNeto17?tab=repositories)
 
-## 03 / Projetos em destaque
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://binhocelulares.com.br"><img src="assets/project-binho.svg" width="100%" alt="Binho Celulares: catálogo digital e gestão de estoque. HTML, CSS, JavaScript e PHP." /></a>
-<br/><a href="https://binhocelulares.com.br">Acessar site</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://geoeduca.online"><img src="assets/project-geoeduca.svg" width="100%" alt="GeoEduca: plataforma educacional de geografia. JavaScript e Supabase." /></a>
-<br/><a href="https://geoeduca.online">Acessar plataforma</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/JoaquimNeto17/Kronet"><img src="assets/project-kronet.svg" width="100%" alt="Kronet: plataforma de agendamentos e gestão de atendimentos. Python, Flask e Supabase." /></a>
-<br/><a href="https://github.com/JoaquimNeto17/Kronet">Ver repositório</a>
-</td>
-<td width="50%" valign="top">
-<img src="assets/project-scoutlab.svg" width="100%" alt="ScoutLab: projeto planejado de análise de desempenho e scouting futebolístico." />
-<br/>Próximo projeto de dados
-</td>
-</tr>
-</table>
-
-**Outros projetos:** [Portal Acácio Piedade](https://portal-acacio-piedade-topaz.vercel.app/) · [Chatbot com IA](https://chat-bot-front-beta.vercel.app/) · [Todos os repositórios](https://github.com/JoaquimNeto17?tab=repositories)
-
-## 04 / GitHub Activity
-
-<div align="center">
-  <a href="https://github.com/JoaquimNeto17">
-    <img src="https://streak-stats.demolab.com?user=JoaquimNeto17&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=58A6FF" width="70%" alt="Estatísticas de contribuição do GitHub" />
-  </a>
-</div>
-
-[Consultar atividade e contribuições no GitHub](https://github.com/JoaquimNeto17)
-
-## 05 / Conexões
-
-[GitHub](https://github.com/JoaquimNeto17) · [Projetos](https://github.com/JoaquimNeto17?tab=repositories) · [Binho Celulares](https://binhocelulares.com.br)
+<br clear="both" />
 
 ---
 
-<sub>Joaquim Neto / Software Development &amp; Data Analytics</sub>
+## Tecnologias e ferramentas
+
+**Dados e bancos de dados**
+
+<img src="https://skillicons.dev/icons?i=py,mysql,postgres,supabase&theme=dark" alt="Python, MySQL, PostgreSQL e Supabase" />
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+**Desenvolvimento web e mobile**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,flask,php&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Flask e PHP" />
+
+React Native · Expo Go
+
+**Ferramentas e infraestrutura**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,firebase,vercel&theme=dark" alt="Git, GitHub, VS Code, Figma, Firebase e Vercel" />
+
+---
+
+## Formação e atuação
+
+**SENAI** · Análise e Desenvolvimento de Sistemas
+
+Formação em desenvolvimento de software, lógica de programação e bancos de dados. Cursos concluídos em Excel e Power BI.
+
+**Binho Celulares** · Desenvolvimento de soluções digitais
+
+Atuação em projetos de presença digital, catálogo de produtos e ferramentas de gestão de estoque.
+
+---
+
+## Projetos em destaque
+
+### [GeoEduca](https://geoeduca.online)
+
+Plataforma educacional de geografia com jogos, trilhas de aprendizagem e acompanhamento pedagógico.
+
+`JavaScript` `Supabase`
+
+### [Binho Celulares](https://binhocelulares.com.br)
+
+Site comercial, catálogo digital e ferramentas de gestão de estoque.
+
+`HTML` `CSS` `JavaScript` `PHP` `MySQL`
+
+### [Kronet](https://github.com/JoaquimNeto17/Kronet)
+
+Plataforma de agendamentos e organização de atendimentos.
+
+`Python` `Flask` `Supabase`
+
+### ScoutLab
+
+Projeto planejado de análise de dados e scouting futebolístico, com foco em métricas de desempenho e comparação de atletas.
+
+`Python` `SQL` `Power BI` (tecnologias propostas)
+
+[Explorar todos os repositórios →](https://github.com/JoaquimNeto17?tab=repositories)
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaquimNeto17&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=58A6FF&amp;icon_color=58A6FF&amp;rank_icon=github" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaquimNeto17&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=58A6FF" alt="Linguagens mais utilizadas" />
+</p>
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=JoaquimNeto17&amp;theme=github-dark-blue&amp;hide_border=true" alt="Sequência de contribuições" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Joaquim Neto · Software Development &amp; Data Analytics</sub>
+</p>
