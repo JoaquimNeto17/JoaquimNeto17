@@ -1,12 +1,12 @@
-# Olá, eu sou Joaquim Neto!
+# Joaquim Neto
 
 <img src="assets/developer-illustration.svg" alt="Ilustração de um notebook com código Python e visualização de dados" width="290" align="right" />
 
-**Desenvolvimento de software · Data Analytics**
+**Desenvolvimento de Software | Análise de Dados**
 
-Estudante de Análise e Desenvolvimento de Sistemas no SENAI. Desenvolvo aplicações e soluções digitais com interesse especial em bancos de dados e análise de dados.
+Sou estudante de Análise e Desenvolvimento de Sistemas no SENAI. Tenho experiência com desenvolvimento web e bancos de dados.
 
-Atualmente, estou aprofundando meus conhecimentos em Python, SQL, inteligência analítica e análise de desempenho esportivo.
+Meu foco de estudo atual é a análise de dados com Python, SQL e Power BI, incluindo aplicações no futebol.
 
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaquimNeto17)
 [![Portfólio](https://img.shields.io/badge/Meus_projetos-1F6FEB?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaquimNeto17?tab=repositories)
@@ -15,7 +15,7 @@ Atualmente, estou aprofundando meus conhecimentos em Python, SQL, inteligência 
 
 ## Tecnologias e ferramentas
 
-**Dados e análise**
+**Análise de dados e bancos de dados**
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,mysql,postgres,supabase&amp;theme=dark" height="40" alt="Python, MySQL, PostgreSQL e Supabase" />
@@ -42,40 +42,40 @@ Atualmente, estou aprofundando meus conhecimentos em Python, SQL, inteligência 
 
 ## Formação e atuação
 
-**SENAI** · Análise e Desenvolvimento de Sistemas  
-Formação em desenvolvimento de software, lógica de programação e bancos de dados.
+**Análise e Desenvolvimento de Sistemas | SENAI**  
+Desenvolvimento de software, programação e bancos de dados.
 
-**Formação complementar** · Excel e Power BI  
-Cursos concluídos, com foco em organização, análise e visualização de dados.
+**Excel e Power BI**  
+Cursos concluídos na área de análise e visualização de dados.
 
-**Binho Celulares** · Desenvolvimento de soluções digitais  
-Atuação em projetos de presença digital, catálogo de produtos e gestão de estoque.
+**Binho Celulares**  
+Desenvolvimento e manutenção do site, catálogo de produtos e sistema de estoque.
 
 ## Projetos em destaque
 
-**[GeoEduca ↗](https://geoeduca.online)** · Tecnologia educacional  
-Plataforma de geografia com jogos, trilhas de aprendizagem e acompanhamento pedagógico.
+**[GeoEduca](https://geoeduca.online)**  
+Plataforma de ensino de geografia com jogos educativos e acompanhamento da aprendizagem.
 
 `JavaScript` `Supabase`
 
-**[Binho Celulares ↗](https://binhocelulares.com.br)** · Comércio digital  
-Site comercial, catálogo digital e ferramentas para gestão de estoque.
+**[Binho Celulares](https://binhocelulares.com.br)**  
+Site institucional, catálogo de celulares e sistema de gestão de estoque.
 
 `HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
-**[Kronet ↗](https://github.com/JoaquimNeto17/Kronet)** · Produtividade  
-Plataforma de agendamentos e organização de atendimentos.
+**[Kronet](https://github.com/JoaquimNeto17/Kronet)**  
+Sistema de agendamento e gestão de clientes.
 
 `Python` `Flask` `Supabase`
 
-**ScoutLab** · Análise esportiva · *Planejado*  
-Projeto de dados e scouting futebolístico, voltado à avaliação de desempenho e comparação de atletas.
+**ScoutLab** *(projeto planejado)*  
+Análise de desempenho e comparação de jogadores de futebol a partir de dados estatísticos.
 
 `Python` `SQL` `Power BI` (tecnologias propostas)
 
-[Ver todos os repositórios →](https://github.com/JoaquimNeto17?tab=repositories)
+[Ver todos os repositórios](https://github.com/JoaquimNeto17?tab=repositories)
 
-## GitHub Stats
+## Estatísticas do GitHub
 
 <div align="center">
   <picture>
@@ -98,5 +98,5 @@ Projeto de dados e scouting futebolístico, voltado à avaliação de desempenho
 ---
 
 <p align="center">
-  <sub>Joaquim Neto · Software Development &amp; Data Analytics</sub>
+  <sub>Joaquim Neto | Desenvolvimento de Software e Análise de Dados</sub>
 </p>
